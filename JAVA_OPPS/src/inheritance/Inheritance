@@ -1,3 +1,27 @@
 inheritance 
 
-inheritance  in the java  is  a  mech 
+inheritance  in the java  is  a  mechanism in which an object acquires all properties and  behaviour of a parent object.it is an important part of  the OOPS(object orianted programming system) 
+
+
+the  idea behind inhertance in java is that you create  new  classes that are  built upon existing classes. inhertance  represent  is relation 
+which also known as  paresnt child  relationship 
+
+
+syntax 
+
+class Subclass-name extends superclassname {
+//method
+}
+
+
+types  of  inhertance  in the  java 
+ 1.single 
+ 2.multiple
+ 3.hierarchical 
+ 
+ 
+ interfaces  supports  only 
+ 
+ 4.multiple  
+ 5.hybrid
+ 
